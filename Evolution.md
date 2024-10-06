@@ -31,7 +31,8 @@ The analysis should also related with the technique you used, not the `if-else` 
 
 ### Demo
 
-![Demo 1](images/splendor_demo1.gif)
+![Demo 1](https://github.com/user-attachments/assets/848c56e6-97fa-4ea3-ac4d-5bc1106275f6)
+
 
 #### Group results: Game - ?/?/? 
 #### Tournament results: Position - ?
