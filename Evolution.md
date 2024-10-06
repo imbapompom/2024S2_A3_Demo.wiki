@@ -37,7 +37,7 @@ The analysis should also related with the technique you used, not the `if-else` 
 #### Group results: Game - ?/?/? 
 #### Tournament results: Position - ?
 
-![Demo 1](images/standing1.png)
+![Demo 1](https://github.com/user-attachments/assets/2a313e39-5d0e-4446-9be4-0b7ac198ca86)
 
 #### Strategy summary
 
